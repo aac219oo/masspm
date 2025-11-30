@@ -1,0 +1,49 @@
+Input {
+  border-radius: 26px !important;
+  width: 302px !important;
+  color: #545454 !important;
+  margin: 0 10px !important;
+  height: 32px;
+}
+
+.ant-select-selector {
+  border-radius: 26px !important;
+  color: #545454 !important;
+  min-width: 150px;
+  margin: 0 5px !important;
+}
+
+.search-btn-container {
+  display: flex;
+  padding: 10px;
+  align-items: center;
+}
+
+.dark-btn div {
+  background-color: #0A516D;
+  color: #fff;
+  border: 0;
+  border-radius: 26px;
+  padding: 4px 15px;
+  margin-right: 10px;
+}
+
+.dark-btn div:hover {
+  cursor: pointer;
+}
+
+.search {
+  height: 36px;
+  width: 38px;
+  border-radius: 26px;
+  background-color: #545454;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.search:hover {
+  cursor: pointer;
+}

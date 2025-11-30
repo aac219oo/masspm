@@ -1,0 +1,32 @@
+.format{
+  width: 90%;
+  .ant-list-empty-text{
+    display: none;
+  }
+  .btn-container{
+    width: 100%;
+    display: flex;
+    justify-content: right;
+    button{
+      font-size: 12px;
+      background-color: #DDDDDD;
+      color: black;
+      height: auto;
+    }
+  }
+  p{
+    margin: 0;
+  }
+  .ant-list-item{
+    .ql-size-small{
+      font-size: 0.75em;
+    }
+    .ql-size-large {
+      font-size: 1.5em;
+    }
+    .ql-size-huge {
+      font-size: 2.5em;
+    }
+
+  }
+}

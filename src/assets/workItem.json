@@ -1,0 +1,122 @@
+[
+  {
+    "key": "1",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-16",
+    "ExecutionDate": "2024-07-16",
+    "ECDate": "2024-08-01",
+    "ACDate": "2024-07-16",
+    "UpdateDate": "2024-07-16",
+    "priority": "中",
+    "status": "未完成"
+  },
+  {
+    "key": "2",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-17",
+    "ExecutionDate": "2024-07-18",
+    "ECDate": "2024-08-12",
+    "ACDate": "2024-07-19",
+    "UpdateDate": "2024-07-17",
+    "priority": "高",
+    "status": "已完成"
+  },
+  {
+    "key": "3",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-18",
+    "ExecutionDate": "2024-07-19",
+    "ECDate": "2024-08-03",
+    "ACDate": "2024-07-20",
+    "UpdateDate": "2024-07-18",
+    "priority": "低",
+    "status": "已完成"
+  },
+  {
+    "key": "4",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-19",
+    "ExecutionDate": "2024-07-20",
+    "ECDate": "2024-08-04",
+    "ACDate": "2024-07-21",
+    "UpdateDate": "2024-07-19",
+    "priority": "中",
+    "status": "未完成"
+  },
+  {
+    "key": "5",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-20",
+    "ExecutionDate": "2024-07-21",
+    "ECDate": "2024-08-15",
+    "ACDate": "2024-07-22",
+    "UpdateDate": "2024-07-20",
+    "priority": "高",
+    "status": "已逾期"
+  },
+  {
+    "key": "6",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-21",
+    "ExecutionDate": "2024-07-22",
+    "ECDate": "2024-08-06",
+    "ACDate": "2024-07-23",
+    "UpdateDate": "2024-07-21",
+    "priority": "低",
+    "status": "未完成"
+  },
+  {
+    "key": "7",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-22",
+    "ExecutionDate": "2024-07-23",
+    "ECDate": "2024-08-07",
+    "ACDate": "2024-07-24",
+    "UpdateDate": "2024-07-22",
+    "priority": "中",
+    "status": "已逾期"
+  },
+  {
+    "key": "8",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-23",
+    "ExecutionDate": "2024-07-24",
+    "ECDate": "2024-08-08",
+    "ACDate": "2024-07-25",
+    "UpdateDate": "2024-07-23",
+    "priority": "高",
+    "status": "已完成"
+  },
+  {
+    "key": "9",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-24",
+    "ExecutionDate": "2024-07-25",
+    "ECDate": "2024-08-01",
+    "ACDate": "2024-07-26",
+    "UpdateDate": "2024-07-24",
+    "priority": "低",
+    "status": "未完成"
+  },
+  {
+    "key": "10",
+    "project": "服務團隊",
+    "incharge": "鄭育龍",
+    "AssignedDate": "2024-07-25",
+    "ExecutionDate": "2024-07-26",
+    "ECDate": "2024-08-10",
+    "ACDate": "2024-07-27",
+    "UpdateDate": "2024-07-25",
+    "priority": "中",
+    "status": "已逾期"
+  }
+]

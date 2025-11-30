@@ -1,0 +1,25 @@
+.header{
+  height: 70px;
+  background-color: rgb(0,33,166);
+  width: 100vw;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+.logo{
+  height: 80%;
+  margin-left: 15px;
+}
+.pack1{
+  margin-left: 20px;
+  margin-right: 20px;  
+}
+.pack1 a{
+  margin-left: 15px;
+  margin-right: 15px;
+}
+#root {
+  overflow-x: hidden;
+}

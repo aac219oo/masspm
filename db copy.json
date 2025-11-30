@@ -1,0 +1,318 @@
+{
+  "members": [
+    {
+      "id": "1",
+      "key": "1",
+      "name": "006 許家瑜",
+      "mail": "aac219oo@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": "2",
+      "key": "2",
+      "name": "00117 王大明",
+      "mail": "wangdaming@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": "3",
+      "key": "3",
+      "name": "00118 李小華",
+      "mail": "lixiaohua@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": "4",
+      "key": "4",
+      "name": "00116 許家瑜",
+      "mail": "xujiaoyu@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": "5",
+      "key": "5",
+      "name": "00117 王大明",
+      "mail": "wangdaming02@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": "6",
+      "key": "6",
+      "name": "00118 李小華",
+      "mail": "lixiaohua02@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": "7",
+      "key": "7",
+      "name": "00116 許家瑜",
+      "mail": "xujiaoyu02@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": "8",
+      "key": "8",
+      "name": "00117 王大明",
+      "mail": "wangdaming03@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": "9",
+      "key": "9",
+      "name": "00118 李小華",
+      "mail": "lixiaohua03@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": "10",
+      "key": "10",
+      "name": "00116 許家瑜",
+      "mail": "xujiaoyu03@mail.mass-tech.com.tw",
+      "github": "",
+      "access": "PM"
+    },
+    {
+      "id": 11,
+      "key": 11,
+      "name": "00118 李小華",
+      "mail": "-",
+      "github": "123",
+      "access": "-"
+    }
+  ],
+  "main": [
+    {
+      "key": "1",
+      "name": "工作項目01",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-01",
+      "id": "2fba"
+    },
+    {
+      "key": "2",
+      "name": "榮民總醫院_榮總_健康中心網站線上預約及二次開發",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-05",
+      "id": "3e4a"
+    },
+    {
+      "key": "3",
+      "name": "台北大眾捷運股份有限公司_物料系統軟體維護",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "a7bc"
+    },
+    {
+      "key": "4",
+      "name": "內政部國家公園署海洋國家公園管理處_行政資訊入口網擴充維護案(案號：112104)",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "e6f3"
+    },
+    {
+      "key": "5",
+      "name": "凱旋旅行社股份有限公司_",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "3089"
+    },
+    {
+      "key": "6",
+      "name": "麥斯科技有限公司_",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "a3af"
+    },
+    {
+      "key": "7",
+      "name": "麥斯科技有限公司_案件簽約前工作事項",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "3f60"
+    },
+    {
+      "key": "8",
+      "name": "新北市政府高灘地管理處_113年度新北大都會公園專網維護",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "2e71"
+    },
+    {
+      "key": "9",
+      "name": "榮民總醫院_榮總_健康中心網站線上預約及二次開發",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "5dc1"
+    },
+    {
+      "key": "10",
+      "name": "榮民總醫院_榮總_健康中心網站線上預約及二次開發",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "ad5c"
+    },
+    {
+      "key": "11",
+      "name": "榮民總醫院_榮總_健康中心網站線上預約及二次開發",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "0d34"
+    },
+    {
+      "key": "12",
+      "name": "榮民總醫院_榮總_健康中心網站線上預約及二次開發",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "b399"
+    },
+    {
+      "key": "13",
+      "name": "榮民總醫院_榮總_健康中心網站線上預約及二次開發",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "901d"
+    },
+    {
+      "key": "14",
+      "name": "榮民總醫院_榮總_健康中心網站線上預約及二次開發",
+      "pm": "許家瑜",
+      "up": "鄭育龍",
+      "type": "開發案",
+      "stage": "開發中",
+      "date": "2024-08-08",
+      "id": "9021"
+    }
+  ],
+  "ProjectContent": [
+    {
+      "id": "2fba",
+      "tasks": [
+        {
+          "key": "1",
+          "project": "工作項目01",
+          "incharge": "鄭育龍",
+          "AssignedDate": "2024-07-16",
+          "ExecutionDate": "2024-07-16",
+          "ECDate": "2024-08-01",
+          "ACDate": "2024-07-16",
+          "UpdateDate": "2024-07-16",
+          "priority": "高",
+          "status": "未完成"
+        },
+        {
+          "key": "2",
+          "project": "工作項目001",
+          "incharge": "鄭育龍",
+          "AssignedDate": "2024-07-16",
+          "ExecutionDate": "2024-07-16",
+          "ECDate": "2024-08-01",
+          "ACDate": "2024-07-16",
+          "UpdateDate": "2024-07-16",
+          "priority": "中",
+          "status": "未完成"
+        },
+        {
+          "key": "3",
+          "project": "工作項目0001",
+          "incharge": "鄭育龍",
+          "AssignedDate": "2024-07-16",
+          "ExecutionDate": "2024-07-16",
+          "ECDate": "2024-08-01",
+          "ACDate": "2024-07-16",
+          "UpdateDate": "2024-07-16",
+          "priority": "中",
+          "status": "未完成"
+        }
+      ]
+    },
+    {
+      "id": "3e4a",
+      "tasks": [
+        {
+          "key": "1",
+          "project": "工作項目02",
+          "incharge": "鄭育龍",
+          "AssignedDate": "2024-07-16",
+          "ExecutionDate": "2024-07-16",
+          "ECDate": "2024-08-01",
+          "ACDate": "2024-07-16",
+          "UpdateDate": "2024-07-16",
+          "priority": "中",
+          "status": "未完成"
+        },
+        {
+          "key": "2",
+          "project": "工作項目002",
+          "incharge": "鄭育龍",
+          "AssignedDate": "2024-07-16",
+          "ExecutionDate": "2024-07-16",
+          "ECDate": "2024-08-01",
+          "ACDate": "2024-07-16",
+          "UpdateDate": "2024-07-16",
+          "priority": "中",
+          "status": "未完成"
+        },
+        {
+          "key": "3",
+          "project": "工作項目0002",
+          "incharge": "鄭育龍",
+          "AssignedDate": "2024-07-16",
+          "ExecutionDate": "2024-07-16",
+          "ECDate": "2024-08-01",
+          "ACDate": "2024-07-16",
+          "UpdateDate": "2024-07-16",
+          "priority": "中",
+          "status": "未完成"
+        }
+      ]
+    }
+  ]
+}
